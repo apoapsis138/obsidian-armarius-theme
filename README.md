@@ -1,6 +1,6 @@
 # Armarius — Obsidian Theme
 
-An illuminated manuscript theme for [Obsidian](https://obsidian.md), inspired by medieval scriptoria and the thirteen Houses of Hermes from *Ars Magica*.
+An illuminated manuscript theme for [Obsidian](https://obsidian.md), originally designed for **[Armarius](https://github.com/apoapsis138/Armarius)** — the *Ars Magica 5th Edition* Saga Manager — and adapted for Obsidian with all thirteen Houses of Hermes, Scriptorum, and Dark Grimoire.
 
 > Created by **Apoapsis**. 100% offline and self-contained — all fonts, paper textures, and sigil watermarks are embedded with zero external network requests.
 
