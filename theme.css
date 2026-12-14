@@ -2110,18 +2110,18 @@ body.am-hide-props .markdown-preview-view.armarius .metadata-container {
   border-collapse: collapse;
   font-variant-numeric: oldstyle-nums tabular-nums;
 }
-.markdown-rendered th {
+.markdown-rendered table th {
   font-variant: small-caps;
   letter-spacing: 0.04em;
   color: var(--am-label);
   font-weight: 600;
-  border-bottom: 2px solid var(--am-gilt) !important;
+  border-bottom: 2px solid var(--am-gilt);
   background: transparent;
 }
-.markdown-rendered td,
-.markdown-rendered th {
-  border-left: none !important;
-  border-right: none !important;
+.markdown-rendered table td,
+.markdown-rendered table th {
+  border-left: none;
+  border-right: none;
 }
 .markdown-rendered tbody tr:nth-child(even) {
   background: color-mix(in srgb, var(--am-panel) 22%, transparent);
@@ -2204,8 +2204,8 @@ body.am-hide-props .markdown-preview-view.armarius .metadata-container {
 .callout[data-callout="infobox"] tbody tr:nth-child(even) {
   background: transparent;
 }
-.callout[data-callout="infobox"] tbody tr + tr td {
-  border-top: 1px dotted var(--am-rule) !important;
+.markdown-rendered .callout[data-callout="infobox"] tbody tr + tr td {
+  border-top: 1px dotted var(--am-rule);
 }
 .callout[data-callout="infobox"] img {
   display: block;
@@ -2548,9 +2548,11 @@ body.am-e-ledger .markdown-preview-view.armarius table {
   border-bottom: 3px double var(--am-ink);
   font-variant-numeric: oldstyle-nums tabular-nums;
 }
-body.am-e-ledger .markdown-preview-view.armarius table th { border-bottom: 1.5px solid var(--am-ink) !important; }
+body.am-e-ledger .markdown-preview-view.armarius .markdown-rendered table th,
+body.am-e-ledger .markdown-preview-view.armarius table th { border-bottom: 1.5px solid var(--am-ink); }
 body.am-e-ledger .markdown-preview-view.armarius table tbody tr:nth-child(even) { background: transparent; }
-body.am-e-ledger .markdown-preview-view.armarius table td { border-bottom: 1px solid color-mix(in srgb, var(--am-rule) 45%, transparent) !important; }
+body.am-e-ledger .markdown-preview-view.armarius .markdown-rendered table td,
+body.am-e-ledger .markdown-preview-view.armarius table td { border-bottom: 1px solid color-mix(in srgb, var(--am-rule) 45%, transparent); }
 body.am-e-ledger .markdown-preview-view.armarius .callout[data-callout="infobox"] table { border: none; }
 
 /* K. Lozenge bullets */
@@ -2579,17 +2581,18 @@ body.am-e-explicit .markdown-preview-view.armarius:not(.am-hub) .mod-footer::bef
 .am-case-name { display: flex; justify-content: space-between; gap: 1em; font-variant: small-caps; letter-spacing: 0.06em; color: var(--am-label); font-weight: 600; border-bottom: 1px solid color-mix(in srgb, var(--am-rule) 60%, transparent); margin-bottom: 0.4em; }
 .am-case-name span { font-variant: normal; letter-spacing: 0; font-style: italic; font-weight: 400; }
 .am-shelfrows {
-  display: flex; flex-wrap: wrap; column-gap: 3px; row-gap: 14px;
+  display: flex; flex-wrap: wrap; gap: 14px 3px;
   padding: 0 10px 14px;
   background-image: repeating-linear-gradient(to bottom, transparent 0 230px, var(--am-shelf-plank, #8A6630) 230px, var(--am-shelf-back, #4A3418) 244px);
 }
 .am-slot { height: 230px; display: flex; align-items: flex-end; }
+.markdown-rendered .am-shelfrows a.am-book,
 .am-shelfrows .am-book {
   position: relative; width: var(--w, 34px); height: var(--h, 200px);
   background: linear-gradient(90deg, rgba(0,0,0,0.35), transparent 22%, rgba(255,255,255,0.08) 48%, transparent 70%, rgba(0,0,0,0.4)), var(--leather);
   border-radius: 2px 2px 1px 1px;
   display: flex; align-items: center; justify-content: center;
-  text-decoration: none !important;
+  text-decoration: none;
   cursor: pointer;
 }
 .am-shelfrows .am-book::before,
@@ -2615,12 +2618,7 @@ body.am-e-explicit .markdown-preview-view.armarius:not(.am-hub) .mod-footer::bef
                       faint blind-pressed tail sign)
    ============================================================================ */
 
-/* Family heading fonts can be switched back to classic Scriptorum (EB Garamond +
-   Uncial Antiqua) via Style Settings > Armarius > Use family heading fonts. */
-body.am-no-family-fonts {
-  --am-title-font: var(--am-uncial) !important;
-  --am-heading-font: var(--font-text-theme) !important;
-}
+/* Family heading font override is placed at the bottom so cascade + specificity win without !important. */
 
 /* ------------------------------------------------------------- True Lineages
    Bonisagus, Guernicus, Mercere, Tremere:
@@ -2798,5 +2796,15 @@ body:is(.am-fam-renounced, .am-theme-diedne).am-e-explicit .markdown-preview-vie
   mask-repeat: no-repeat;
   -webkit-mask-position: center;
   mask-position: center;
+}
+
+/* Classic Scriptorum headings only (Style Settings toggle). */
+body.am-no-family-fonts,
+body.am-no-family-fonts:is(.am-fam-true-lineage, .am-theme-bonisagus, .am-theme-guernicus, .am-theme-mercere, .am-theme-tremere),
+body.am-no-family-fonts:is(.am-fam-mystery-cult, .am-theme-bjornaer, .am-theme-criamon, .am-theme-merinita, .am-theme-verditius),
+body.am-no-family-fonts:is(.am-fam-societas, .am-theme-ex-miscellanea, .am-theme-flambeau, .am-theme-jerbiton, .am-theme-tytalus),
+body.am-no-family-fonts:is(.am-fam-renounced, .am-theme-diedne) {
+  --am-title-font: var(--am-uncial);
+  --am-heading-font: var(--font-text-theme);
 }
 

@@ -51,7 +51,7 @@ An illuminated manuscript theme for [Obsidian](https://obsidian.md), originally 
 
 ## Licences & Attribution
 
-See [LICENSE](LICENSE) for full details:
+See [LICENSE](LICENSE) (GPL-3.0-only) and [NOTICE.md](NOTICE.md) for full details:
 
 - **Theme CSS & generated paper textures**: **GPL-3.0-only**, © 2026 **Apoapsis**.
 - **House sigil watermarks**: Adapted from Atlas Games's Open Ars Magica symbols — Based on the material for *Ars Magica*, ©1993–2024, licensed by Trident, Inc. d/b/a Atlas Games®, under **CC-BY-SA 4.0**.
