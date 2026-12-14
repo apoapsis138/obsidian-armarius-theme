@@ -1,0 +1,33 @@
+Armarius Obsidian Theme — Licences & Attributions
+=================================================
+
+1. Theme Stylesheet & Generated Paper Textures — GPL-3.0-only
+-------------------------------------------------------------
+Copyright (c) 2026 Apoapsis.
+
+`theme.css` and `manifest.json` are licensed under the GNU General Public
+License, version 3 (GPL-3.0-only).
+Full text: https://www.gnu.org/licenses/gpl-3.0.en.html
+
+2. House Sigil Watermarks — CC BY-SA 4.0
+----------------------------------------
+The embedded House sigil silhouettes are adapted from the released images on
+Atlas Games's Open Ars Magica page (https://atlas-games.com/arsmagica/openars):
+
+  Based on the material for Ars Magica, (c)1993-2024, licensed by Trident, Inc.
+  d/b/a Atlas Games(R), under Creative Commons Attribution-ShareAlike 4.0
+  International license ("CC-BY-SA 4.0").
+
+Changes made: trimmed, centred on a square, traced to monochrome alpha masks.
+House Guernicus uses the Quaesitor symbol. These adaptations are available
+under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+
+3. Embedded Fonts — SIL Open Font License 1.1
+---------------------------------------------
+The following fonts are embedded in `theme.css` under the SIL Open Font
+License 1.1 (https://openfontlicense.org/):
+
+- EB Garamond
+- Uncial Antiqua
+- Cinzel
+- Manufacturing Consent
