@@ -4,8 +4,6 @@ An illuminated manuscript theme for [Obsidian](https://obsidian.md), originally 
 
 > Created by **Apoapsis**. 100% offline and self-contained — all fonts, paper textures, and sigil watermarks are embedded with zero external network requests.
 
-![Armarius Light & Dark Preview](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/00-light-dark.png)
-
 ---
 
 ## Features
