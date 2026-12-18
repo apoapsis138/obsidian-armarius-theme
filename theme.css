@@ -2960,8 +2960,10 @@ body.am-fleuron-buttons button.mod-cta {
   from { background-position: -250% 0; }
   to { background-position: 350% 0; }
 }
+/* Kanban cards are left out: Bases places each one absolutely, and making
+   them relative stacks them in the flow on top of their offsets. */
 body.am-gilt-sheen :is(.am-tile, .callout[data-callout-metadata~="tile"], .am-tiled .callout .callout,
-  .bases-kanban-card, .am-leaf, .callout[data-callout-metadata~="leaf"], .am-leafed .callout .callout) {
+  .am-leaf, .callout[data-callout-metadata~="leaf"], .am-leafed .callout .callout) {
   position: relative;
 }
 body.am-gilt-sheen :is(.am-tile, .callout[data-callout-metadata~="tile"], .am-tiled .callout .callout,
