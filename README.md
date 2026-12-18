@@ -28,7 +28,13 @@ An illuminated manuscript theme for [Obsidian](https://obsidian.md), originally 
 ## Screenshots
 
 ### House Sub-Themes & Family Forms
-![House Sub-Themes Gallery](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/04-house-themes-gallery.png)
+Each House in light mode beside the same note in dark, grouped by family.
+
+![Scriptorum and Dark Grimoire](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/04-gallery-01-scriptorum.jpg)
+![The True Lineages: Bonisagus, Guernicus, Mercere, Tremere](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/04-gallery-02-true-lineages.jpg)
+![The Mystery Cults: Bjornaer, Criamon, Merinita, Verditius](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/04-gallery-03-mystery-cults.jpg)
+![The Societates: Ex Miscellanea, Flambeau, Jerbiton, Tytalus](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/04-gallery-04-societates.jpg)
+![The Renounced: Diedne](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/04-gallery-05-renounced.jpg)
 
 ### Scriptorum (Light)
 ![Home Page — Scriptorum Light](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/01-home-scriptorum-light.png)
