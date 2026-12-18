@@ -4,7 +4,7 @@ An illuminated manuscript theme for [Obsidian](https://obsidian.md), originally 
 
 > Created by **Apoapsis**. 100% offline and self-contained — all fonts, paper textures, and sigil watermarks are embedded with zero external network requests.
 
-![Armarius Light & Dark Preview](screenshot.png)
+![Armarius Light & Dark Preview](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/00-light-dark.png)
 
 ---
 
@@ -30,26 +30,26 @@ An illuminated manuscript theme for [Obsidian](https://obsidian.md), originally 
 ## Screenshots
 
 ### House Sub-Themes & Family Forms
-![House Sub-Themes Gallery](docs/screenshots/04-house-themes-gallery.png)
+![House Sub-Themes Gallery](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/04-house-themes-gallery.png)
 
 ### Scriptorum (Light)
-![Home Page — Scriptorum Light](docs/screenshots/01-home-scriptorum-light.png)
+![Home Page — Scriptorum Light](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/01-home-scriptorum-light.png)
 
 ### House Bonisagus (Light) — Heraldry, Margin Gloss, Bookshelf & Wax Seal
-![Example Covenant — House Bonisagus Light](docs/screenshots/02-covenant-bonisagus-light.png)
+![Example Covenant — House Bonisagus Light](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/02-covenant-bonisagus-light.png)
 
 ### House Tremere (Dark)
-![Magus Sheet — House Tremere Dark](docs/screenshots/03-magus-tremere-dark.png)
+![Magus Sheet — House Tremere Dark](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/03-magus-tremere-dark.png)
 
 ### Cards & Gilt Leaves
-![Stat tiles over two gilt leaves — House Tremere Dark](docs/screenshots/06-cards-leaves-tremere-dark.png)
-![Stat tiles over two gilt leaves — Scriptorum Light](docs/screenshots/08-cards-leaves-scriptorum-light.png)
+![Stat tiles over two gilt leaves — House Tremere Dark](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/06-cards-leaves-tremere-dark.png)
+![Stat tiles over two gilt leaves — Scriptorum Light](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/08-cards-leaves-scriptorum-light.png)
 
 ### The Page Frame Scrolls With the Page
-![Page frame mid-scroll](docs/screenshots/05-frame-scrolls.png)
+![Page frame mid-scroll](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/05-frame-scrolls.png)
 
 ### New Style Settings
-![Style Settings — finishing touches](docs/screenshots/07-style-settings.png)
+![Style Settings — finishing touches](https://raw.githubusercontent.com/apoapsis138/obsidian-armarius-theme/main/docs/screenshots/07-style-settings.png)
 
 ---
 
